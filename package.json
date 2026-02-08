@@ -15,9 +15,9 @@
     "framer-motion": "^12.29.2",
     "lucide-react": "^0.563.0",
     "next": "16.1.4",
-    "react": "19.2.3",
-    "react-dom": "19.2.3",
-    "starknet": "^9.2.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "starknet": "8.1.2",
     "tailwind-merge": "^3.4.0"
   },
   "devDependencies": {
