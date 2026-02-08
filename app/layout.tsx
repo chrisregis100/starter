@@ -1,14 +1,14 @@
 import { StarknetProvider } from "@/components/provider";
 import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Outfit } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"] });
+const outfit = Outfit({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Starknet Africa Counter",
-  description: "A counter app for the Starknet Africa community",
+  title: "Starknet Africa Counter | Futuristic dApp",
+  description: "Experience the future of Ethereum scaling with the Starknet counter.",
 };
 
 export default function RootLayout({
@@ -17,10 +17,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className="dark">
       <body
         className={cn(
-          inter.className,
+          outfit.className,
           "min-h-screen bg-background text-foreground antialiased",
         )}
       >
